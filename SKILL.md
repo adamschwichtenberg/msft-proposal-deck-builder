@@ -83,8 +83,7 @@ structure on their own.
 3. **Benefits section** — executive style, 4–8 benefit cards depending on content; uses the bento layout (see Design System) for emphasis.
 4. **Current vs. future state capabilities comparison.**
 5. **Product-by-product breakdown** — features→benefits bridges, one "product spread" slide per
-   product family (no divider before it; the spread's title names the product). In HTML this was
-   an interactive tabbed explorer; in slides it becomes a sequence of spreads.
+   product family (no divider before it; the spread's title names the product). in slides it becomes a sequence of spreads.
    ***NOTE this product-by-product breakdown should never be more than 2 slides in live-presentation deck format***
 6. **Summary** — recaps the keys of sections 2–5, and why it's important to the customer.
 7. **Pricing / comparative analysis** — must convey the totality of the agreement, not just
@@ -120,20 +119,18 @@ structure on their own.
    term alongside the year-one headline — plus any assumptions (flat pricing, true-up treatment).
    A year-one number without term context is incomplete.
 7. For per-SKU comparisons, use discounted per-unit pricing, not just list pricing.
-8. **IMPORTANT:** For any Microsoft funding such as ECIF or deployment vouchers, ALWAYS include
+8. **IMPORTANT:** For any Microsoft funding, ALWAYS include
    the footnote: "CONFIDENTIAL – FOR DISCUSSION PURPOSES ONLY - Does not constitute an offer and
    creates no binding commitments for either party. Final terms will be those in the executed
    Commercial Licensing Agreement." (Caption-size, ink-faint, bottom of the relevant slide.)
-9. Language: we're selling them the platform to be a frontier firm — being a frontier
-   organization.
-10. Do not use the word "hero" in the deck.
-11. When Copilot is an element or focus, make it apparent that Copilot is the UI and platform
+9. Do not use the word "hero" in the deck.
+10. When Copilot is an element or focus, make it apparent that Copilot is the UI and platform
     for AI and AI Agents.
-12. If prompted by the user — for pricing with multiple offers, after the comparison give each
+11. If prompted by the user — for pricing with multiple offers, after the comparison give each
     offer its own detailed slide so the customer can go offer by offer.
-13. If given conflicting instructions, ask for clarification. Example: with only 3 cards in a
+12. If given conflicting instructions, ask for clarification. Example: with only 3 cards in a
     section and the user says "rearrange the 4 cards to be symmetrical," ask.
-14. Every benefit and product point must be readable on the slides themselves. Speaker notes may
+13. Every benefit and product point must be readable on the slides themselves. Speaker notes may
     supplement, never substitute.
 
 # Product Element Specific Notes
